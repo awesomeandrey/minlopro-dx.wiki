@@ -1,1 +1,28 @@
-Welcome to the minlopro-dx wiki!
+POC List:
+
+- CSS - component transitions upon load (https://levelup.gitconnected.com/css-at-rules-that-every-web-developer-should-know-c63d59209a59)
+- JS Streaming response bodies (JS book - page #524 -- load big JSON by representing load state) - reflect running process in LWC with progress bar
+- Add reCAPTCHA to Experience Cloud site (https://www.learnexperiencecloud.com/article/Implementing-reCAPTCHA-in-Community-Cloud)
+- Update CI pipeline to script which runs test to identify authors of failed tests
+- Case -- queue-based assignment VS skill-based assignment (omni-channel)
+- Community -- practise registration handler
+- Write apex test to verify FLS/OLS settings
+- SSO between DevHub and ScratchOrg
+- Investigate Salesforce Mobile UX
+- PlatformEventSubscriberConfig -- https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_platformeventsubscriberconfig.htm
+- External Client Apps (new Connected App generation)
+- Detect duplicate queueable (https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_dedupe_queueable.htm)
+- DigEx Cookie Consent (https://developer.salesforce.com/docs/platform/lwc/guide/use-config-for-community-builder)
+- Check 'Conditional Field Formatting' section in Opportunity setup page
+- LWC that pulls OLS/FLS and shows them for running user
+- LWC combobox -- use typed-search input when more than 5 items in list
+- POC LWC that works with Workspace API
+- Salesforce (Lightning) Scheduler -- https://developer.salesforce.com/docs/atlas.en-us.salesforce_scheduler_developer_guide.meta/salesforce_scheduler_developer_guide/salesforce_scheduler_intro.htm
+- Apex Email Service 
+- Play with External Auth Identity Provider (Spring 25 -- https://www.jamessimone.net/blog/joys-of-apex/implementing-oauth-browser-flows-properly/)
+- Demo with Activities (Events, Tasks, EmailMessages, Activities) -- https://www.salesforceben.com/salesforce-activities-everything-you-need-to-know/
+- ViewAllObject permission
+- Add stars component (https://www.linkedin.com/posts/yumiibrahimzade_salesforce-trailblazercommunity-activity-7284524649831428096-DRj_?utm_source=share&utm_medium=member_ios)
+- Explore Knowledge and embed it into DigEx
+- Vanilla JS script to validate Twilio signature
+- External App vs Connected App (Custom Attributes at connected app level)
