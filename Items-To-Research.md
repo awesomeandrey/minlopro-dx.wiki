@@ -26,3 +26,4 @@ POC List:
 - Explore Knowledge and embed it into DigEx
 - Vanilla JS script to validate Twilio signature
 - External App vs Connected App (Custom Attributes at connected app level)
+- Adopt 'FeatureToggle' CMT object/records
