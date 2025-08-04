@@ -1,5 +1,3 @@
-# POC Item List
-
 ## P1
 
 - CSS - component transitions upon load (https://levelup.gitconnected.com/css-at-rules-that-every-web-developer-should-know-c63d59209a59)
