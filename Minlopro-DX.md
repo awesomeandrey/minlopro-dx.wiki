@@ -75,13 +75,11 @@ As an example, refer to `namedCredentials` or `customMetadata` folders.
 
 # Useful Commands
 
-Scripts in `package.json`
+Take a look at shortcut scripts in `package.json` file that start with `sf:...` or `src:...`.
 
-Scripts that start with `sf:...` or `src:...` can be invoked with extra parameters passed to them.
-E.g. you can execute particular script passing in ORG alias:
+_Push source to target org_
 
 ```
-// Push source to target org
 npm run src:push -- -o "$SCRATCH_ORG_ALIAS"
 ```
 
@@ -96,8 +94,3 @@ _Publish Community_
 ```
 sf community publish --name "DigEx" --target-org "$SCRATCH_ORG_ALIAS"
 ```
-
-Authorize scratch org using `bash ./scripts/deploy/common/authorize_org.sh` command.
-
-Make sure that the changed codebase files are _prettified_ via `npm run prettier:src:write` command.
-Alternatively, you can run `npm run prettier:src:check` in order to identify _non-prettified_ files.
