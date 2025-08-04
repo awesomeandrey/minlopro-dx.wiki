@@ -1,4 +1,4 @@
-# About
+# Minlopro DX
 
 <img src="https://github.com/awesomeandrey/minlopro-dx/blob/develop/assets/images/MinloproAppLogoMin.png" alt="Minlopro" width="100">
 
