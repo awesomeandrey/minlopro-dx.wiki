@@ -5,7 +5,7 @@
 This is a blueprint repository for a typical Salesforce org-based project which is accompanied with CI/CD automations.
 
 
-# Prerequisites
+## Prerequisites
 
 Install `node` version specified in `package.json` file. It's recommended to
 use [NVM](https://tecadmin.net/install-nvm-macos-with-homebrew/) in order to manage NODE versions on local machine.
@@ -54,7 +54,7 @@ For visual context, take a look at flowchart below:
 
 ![Git Branching Flow](assets/workflows/Git_Branching_Flow.png)
 
-### Release Branch Preparation
+## Release Branch Preparation
 
 Lead developer is responsible for preparing release
 branches. These branches, named `release/**`, serve as buffers for the upcoming release and are created from the `main`
@@ -75,7 +75,7 @@ Follow the steps below:
 This process ensures a structured flow of features into releases, maintaining stability and predictability in release
 management.
 
-## Managing Environment Variables
+# Managing Environment Variables
 
 Environment variables are useful for deploying metadata components with secrets or org-specific settings (e.g.
 usernames, URLs, connected app credentials). This project benefits from GitHub Secrets & Environment Variables feature.
@@ -91,7 +91,7 @@ Follow steps below if there is a need to replace specific setting with variable 
 
 As an example, refer to `namedCredentials` or `customMetadata` folders.
 
-## Scripts in `package.json`
+# Scripts in `package.json`
 
 Scripts that start with `sf:...` or `src:...` can be invoked with extra parameters passed to them.
 E.g. you can execute particular script passing in ORG alias:
