@@ -13,8 +13,6 @@
 - LWC combobox -- use typed-search input when more than 5 items in list
 - POC LWC that works with Workspace API
 - Salesforce (Lightning) Scheduler -- https://developer.salesforce.com/docs/atlas.en-us.salesforce_scheduler_developer_guide.meta/salesforce_scheduler_developer_guide/salesforce_scheduler_intro.htm
-- Apex Email Service 
-- Play with External Auth Identity Provider (Spring 25 -- https://www.jamessimone.net/blog/joys-of-apex/implementing-oauth-browser-flows-properly/)
 - Demo with Activities (Events, Tasks, EmailMessages, Activities) -- https://www.salesforceben.com/salesforce-activities-everything-you-need-to-know/
 - Add stars component (https://www.linkedin.com/posts/yumiibrahimzade_salesforce-trailblazercommunity-activity-7284524649831428096-DRj_?utm_source=share&utm_medium=member_ios)
 - Explore Knowledge and embed it into DigEx
@@ -26,7 +24,7 @@
 - Extract Report via Report API (download as CSV/Excel)
 - Global action OR console button to make tab screenshot and download
 - Play with processImage service LWC (https://developer.salesforce.com/docs/component-library/bundle/lightning-media-utils/documentation)
-- Test browserify and npm package (external library)
+- Test `browserify` and npm package (external library)
 - Support case flow with ability to make screenshot
 - Create report for reports to track unused reports (https://www.linkedin.com/posts/danny-gelfenbaum_are-you-buried-in-reports-cant-see-the-activity-7323326731828846593-9Q1d?utm_source=share&utm_medium=member_desktop&rcm=ACoAACSS4lwBRC5VRnf1YdvnLvT32FufcZs5SuY)
 - Address compound field -- play with geocodes (in SOQL queries -- DISTANCE vs GEOLOCATION keywords)
