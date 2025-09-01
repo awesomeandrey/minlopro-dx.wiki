@@ -4,6 +4,12 @@ MCP (Model Context Protocol) servers are a relatively new concept in the develop
 
 Initially inspired by https://www.jthathapudi.com/blog/setting-up-salesforce-dx-mcp-with-claude-code-in-intellij
 
+## Pricing
+
+Familiarize yourself with pricing model before using Gemini!
+
+<img width="258" height="242" alt="image" src="https://github.com/user-attachments/assets/89039116-d216-4eac-aa20-74e791aced4f" />
+
 ## Gemini Setup
 
 1️⃣ Install [Google Gemini CLI](https://github.com/google-gemini/gemini-cli)
